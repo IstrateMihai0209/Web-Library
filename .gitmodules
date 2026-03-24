@@ -1,0 +1,6 @@
+[submodule "Web-Library-BE"]
+	path = Web-Library-BE
+	url = git@github.com:IstrateMihai0209/Web-Library-BE.git
+[submodule "Web-Library-FE"]
+	path = Web-Library-FE
+	url = git@github.com:IstrateMihai0209/Web-Library-FE.git
